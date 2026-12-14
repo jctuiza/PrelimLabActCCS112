@@ -1,7 +1,7 @@
 =====================================================================
-  TASK & EVENT MANAGER
-  CCS112 - Application Development and Emerging Technologies
-  PRELIM LAB ACTIVITY
+TASK & EVENT MANAGER <br>
+CCS112 - Application Development and Emerging Technologies
+PRELIM LAB ACTIVITY
 =====================================================================
 
 1. PROJECT INFORMATION
