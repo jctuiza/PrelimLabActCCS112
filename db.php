@@ -5,12 +5,11 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 // MySQL settings.
-// IMPORTANT: Use the SAME username and password you use to log in to phpMyAdmin.
 $host = "127.0.0.1";
 $port = "3306";
 $dbname = "task_event_manager";
 $username = "root";
-$password = ""; // If phpMyAdmin asks for a password, enter that password here.
+$password = "";
 
 try {
     $pdo = new PDO(
@@ -24,7 +23,6 @@ try {
         ]
     );
 } catch (PDOException $e) {
-    // Avoid displaying database credentials or internal connection details.
     die(
         "<h2>Database connection failed</h2>" .
         "<p>Check the MySQL username/password in <code>db.php</code>, " .
@@ -32,7 +30,6 @@ try {
     );
 }
 
-// Escape output safely in the pages.
 if (!function_exists('e')) {
     function e($value) {
         return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8');
