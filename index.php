@@ -40,7 +40,7 @@ require 'includes/header.php';
                 <thead class="table-light">
                     <tr>
                         <th>#</th><th>Title</th><th>Category</th><th>Date</th><th>Time</th>
-                        <th>Location</th><th>Priority</th><th>Status</th><th>Added</th>
+                        <th>Location</th><th>Priority</th><th>Status</th><th>Added</th><th class="text-end">Actions</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -60,6 +60,12 @@ require 'includes/header.php';
                         <td><span class="badge text-bg-<?= e($priorityClass[$r['priority']] ?? 'secondary') ?>"><?= e($r['priority']) ?></span></td>
                         <td><span class="badge text-bg-<?= e($statusClass[$r['status']] ?? 'secondary') ?>"><?= e($r['status']) ?></span></td>
                         <td class="small text-muted text-nowrap"><?= e(date('M d, Y', strtotime($r['created_at']))) ?></td>
+                        <td class="text-end text-nowrap">
+                            <a href="edit.php?id=<?= (int)$r['id'] ?>" class="btn btn-sm btn-outline-primary">Edit</a>
+                            <button type="button" class="btn btn-sm btn-outline-danger"
+                                    data-bs-toggle="modal" data-bs-target="#deleteModal"
+                                    data-id="<?= (int)$r['id'] ?>" data-title="<?= e($r['title']) ?>">Delete</button>
+                        </td>
                     </tr>
                 <?php endforeach; ?>
                 </tbody>
@@ -67,5 +73,38 @@ require 'includes/header.php';
         </div>
     </div>
 <?php endif; ?>
+
+<!-- Delete confirmation. The id is sent by POST to delete.php. -->
+<div class="modal fade" id="deleteModal" tabindex="-1" aria-labelledby="deleteModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <form method="post" action="delete.php" class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title fs-5" id="deleteModalLabel">Confirm Delete</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p class="mb-1">Are you sure you want to delete <strong id="deleteTitle"></strong>?</p>
+                <p class="text-danger small mb-0">This action cannot be undone.</p>
+                <input type="hidden" name="id" id="deleteId" value="">
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="submit" class="btn btn-danger">Delete</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    var modal = document.getElementById('deleteModal');
+    if (!modal) return;
+    modal.addEventListener('show.bs.modal', function (event) {
+        var btn = event.relatedTarget;
+        document.getElementById('deleteId').value = btn.getAttribute('data-id');
+        document.getElementById('deleteTitle').textContent = btn.getAttribute('data-title');
+    });
+});
+</script>
 
 <?php require 'includes/footer.php'; ?>
