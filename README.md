@@ -20,7 +20,7 @@ PRELIM LAB ACTIVITY <br />
    Member C (UI and Feedback)  : VALDEZ, MICHAEL ANGELO L. <br />
    
    Section   : 3IT-C <br />
-   Professor : SIR ALBERT ALFORJA <br />
+   Professor : PROF. ALBERT ALFORJA <br />
 
 <br /> 3. FEATURES
 ---------------------------------------------------------------------
