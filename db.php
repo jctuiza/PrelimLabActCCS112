@@ -7,7 +7,7 @@ if (session_status() === PHP_SESSION_NONE) {
 // MySQL settings.
 // IMPORTANT: Use the SAME username and password you use to log in to phpMyAdmin.
 $host = "127.0.0.1";
-$port = "3307";
+$port = "3306";
 $dbname = "task_event_manager";
 $username = "root";
 $password = ""; // If phpMyAdmin asks for a password, enter that password here.
