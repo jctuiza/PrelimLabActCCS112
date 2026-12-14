@@ -4,7 +4,7 @@ CCS112 - Application Development and Emerging Technologies <br />
 PRELIM LAB ACTIVITY <br />
 ===================================================================== <br />
 
-1. PROJECT INFORMATION
+<br /> 1. PROJECT INFORMATION
 ---------------------------------------------------------------------
    Title            : Task & Event Manager <br />
    Domain           : Task or Event Manager <br />
@@ -13,7 +13,7 @@ PRELIM LAB ACTIVITY <br />
    Technologies     : PHP (PDO), MySQL, HTML5, Bootstrap 5, CSS3 <br />
    
 
-2. TEAM MEMBERS
+<br /> 2. TEAM MEMBERS
 ---------------------------------------------------------------------
    Member A (CREATE & UPDATE)           : TUIZA, JOHN CEDRICK E. <br />
    Member B (READ & DELETE)             : RUSTRIA, JAMELLE CASANDRA A. <br />
@@ -22,7 +22,7 @@ PRELIM LAB ACTIVITY <br />
    Section   : 3IT-C <br />
    Professor : SIR ALBERT ALFORJA <br />
 
-3. FEATURES
+<br /> 3. FEATURES
 ---------------------------------------------------------------------
    CREATE
    - Add a new task or event through a labeled form
