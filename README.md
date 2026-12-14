@@ -5,22 +5,22 @@ PRELIM LAB ACTIVITY <br />
 ===================================================================== <br />
 
 1. PROJECT INFORMATION
----------------------------------------------------------------------
-   Title            : Task & Event Manager
-   Domain           : Task or Event Manager
-   Database Name    : task_event_manager
-   Table Name       : tasks_events
-   Technologies     : PHP (PDO), MySQL, HTML5, Bootstrap 5, CSS3
+--------------------------------------------------------------------- <br />
+   Title            : Task & Event Manager <br />
+   Domain           : Task or Event Manager <br />
+   Database Name    : task_event_manager <br />
+   Table Name       : tasks_events <br />
+   Technologies     : PHP (PDO), MySQL, HTML5, Bootstrap 5, CSS3 <br />
    
 
 2. TEAM MEMBERS
----------------------------------------------------------------------
-   Member A (CREATE & UPDATE)           : TUIZA, JOHN CEDRICK E.
-   Member B (READ & DELETE)             : RUSTRIA, JAMELLE CASANDRA A.
-   Member C (UI and Feedback)  : VALDEZ, MICHAEL ANGELO L.
+--------------------------------------------------------------------- <br />
+   Member A (CREATE & UPDATE)           : TUIZA, JOHN CEDRICK E. <br />
+   Member B (READ & DELETE)             : RUSTRIA, JAMELLE CASANDRA A. <br />
+   Member C (UI and Feedback)  : VALDEZ, MICHAEL ANGELO L. <br />
    
-   Section   : 3IT-C
-   Professor : SIR ALBERT ALFORJA
+   Section   : 3IT-C <br />
+   Professor : SIR ALBERT ALFORJA <br />
 
 3. FEATURES
 ---------------------------------------------------------------------
