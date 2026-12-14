@@ -1,7 +1,7 @@
 =====================================================================
   TASK & EVENT MANAGER
   CCS112 - Application Development and Emerging Technologies
-  Prelim Laboratory 1 (CREATE and READ)
+  PRELIM LAB ACTIVITY
 =====================================================================
 
 1. PROJECT INFORMATION
@@ -18,12 +18,12 @@ GitHub Live Link : [paste live link]
 
 2. TEAM MEMBERS
 ---------------------------------------------------------------------
-Member A (CREATE)           : [Full Name]
-Member B (READ)             : [Full Name]
-Member C (UI and Feedback)  : [Full Name]
+Member A (CREATE & UPDATE)           : TUIZA, JOHN CEDRICK E.
+Member B (READ & DELETE)             : RUSTRIA, JAMELLE CASANDRA A.
+Member C (UI and Feedback)  : VALDEZ, MICHAEL ANGELO L.
 
-Section   : [Section]
-Professor : [Professor Name]
+Section   : 3IT-C
+Professor : SIR ALBERT ALFORJA
 
 
 3. FEATURES
@@ -43,6 +43,3 @@ UI AND FEEDBACK
   - Bootstrap layout that works on desktop and mobile
   - Navigation between the records page and the add-record form
   - Clear success and error alerts
-
-Scope: Only CREATE and READ are included. UPDATE and DELETE are
-reserved for the next laboratory exercise.
