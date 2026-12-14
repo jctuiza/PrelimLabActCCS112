@@ -5,7 +5,7 @@ PRELIM LAB ACTIVITY <br />
 ===================================================================== <br />
 
 1. PROJECT INFORMATION
---------------------------------------------------------------------- <br />
+---------------------------------------------------------------------
    Title            : Task & Event Manager <br />
    Domain           : Task or Event Manager <br />
    Database Name    : task_event_manager <br />
@@ -14,7 +14,7 @@ PRELIM LAB ACTIVITY <br />
    
 
 2. TEAM MEMBERS
---------------------------------------------------------------------- <br />
+---------------------------------------------------------------------
    Member A (CREATE & UPDATE)           : TUIZA, JOHN CEDRICK E. <br />
    Member B (READ & DELETE)             : RUSTRIA, JAMELLE CASANDRA A. <br />
    Member C (UI and Feedback)  : VALDEZ, MICHAEL ANGELO L. <br />
