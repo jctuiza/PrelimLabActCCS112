@@ -35,6 +35,17 @@ PRELIM LAB ACTIVITY <br />
    - Shows "No records found." when the table is empty
    - All output is escaped with htmlspecialchars() to prevent XSS
 
+   UPDATE
+   - Edit button on every record opens a pre-filled form for that record
+   - An invalid/nonexistent id shows a "Record not found" message
+   - The primary key is shown as read-only and cannot be changed
+   - Server-side validation, then a prepared UPDATE ... WHERE id = :id
+     
+   DELETE
+   - Delete button on every record opens a confirmation dialog
+   - The id is sent with an HTML form using POST (a GET request deletes nothing)
+   - The server validates the id, checks that the record exists, then runs a prepared DELETE ... WHERE id = :id
+
    UI AND FEEDBACK
    - Bootstrap layout that works on desktop and mobile
    - Navigation between the records page and the add-record form
